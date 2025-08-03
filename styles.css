@@ -1,0 +1,65 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #232526, #414345);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: #111;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 20px limegreen;
+  box-sizing: border-box;
+}
+
+#quote {
+  font-size: 18px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+#quote span.correct {
+  color: lightgreen;
+}
+
+#quote span.incorrect {
+  color: red;
+  text-decoration: underline;
+}
+
+textarea {
+  width: 100%;
+  max-width: 700px;
+  height: 120px;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+
+.info p {
+  margin: 8px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #88d601;
+  color: white;
+  cursor: pointer;
+}
